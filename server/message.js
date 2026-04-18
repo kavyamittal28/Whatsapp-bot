@@ -6,7 +6,7 @@ const messageService = {
             const response = await fetch(url, {
                 method: "POST",
                 headers: {
-                    Authorization: `Bearer ${process.env.WHATSAPP_ACCESS_TOKEN}`,
+                    Authorization: `Bearer ${process.env.WHATSAPP_TOKEN}`,
                     "Content-Type": "application/json"
                 },
                 body: JSON.stringify({
